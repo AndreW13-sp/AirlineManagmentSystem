@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - AMS</title>
+    <link rel="stylesheet" href="./login.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+    <div class="login-container">
+        <div id="message"></div>
+        <form>
+            <div class="input-box">
+                <i class='bx bxs-user'></i>
+                <input type="text" id="userid" placeholder="User ID">
+            </div>
+            <div class="input-box">
+                <i class='bx bx-lock'></i>
+                <input type="password" id="password" placeholder="Password">
+            </div>
+            <button type="button" id="login-btn">Login</button>
+            <!-- Placeholder for error message below the button -->
+            <p id="error-message"></p>
+        </form>
+        <p>New User? <a href="./register.html">Register Yourself</a></p>
+    </div>
+    <script src="./login.js" defer></script>
+</body>
+
+</html>

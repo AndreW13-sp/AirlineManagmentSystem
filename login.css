@@ -1,0 +1,99 @@
+/* General styling */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: teal;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Login container */
+.login-container {
+    background-color: #009999;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 350px; /* Increased container width */
+}
+
+/* Title */
+.login-container h2 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+/* Input fields */
+.input-box {
+    position: relative;
+    margin-bottom: 20px;
+    width: 100%; /* Ensure the input-box takes full width */
+}
+
+.input-box input {
+    width: 100%; /* Input should take full width */
+    padding: 12px 40px; /* Add padding for icons and better appearance */
+    border-radius: 5px;
+    border: none;
+    background-color: #e6f9ff;
+    font-size: 14px;
+    box-sizing: border-box; /* Ensure padding and border are included in width */
+}
+
+.input-box i {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #009999;
+    font-size: 18px;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: white;
+    color: #009999;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #e6f9ff;
+}
+
+/* New user link */
+p {
+    color: white;
+}
+
+p a {
+    color: #ffffb3;
+    text-decoration: none;
+}
+
+p a:hover {
+    text-decoration: underline;
+}
+
+/* Error message styling */
+#error-message {
+    color: rgb(208, 53, 53);
+    font-size: 14px;
+    margin-top: 10px;
+    display: none; /* Initially hide the error message */
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    .login-container {
+        width: 90%;
+        padding:10px;
+    }
+}
